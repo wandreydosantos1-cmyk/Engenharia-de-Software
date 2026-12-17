@@ -1,0 +1,17 @@
+@CadastroProdutos_HostAddress = http://localhost:5118
+
+### Consultar produtos
+GET {{CadastroProdutos_HostAddress}}/api/produtos
+Accept: application/json
+
+###
+
+### Cadastrar produto
+POST {{CadastroProdutos_HostAddress}}/api/produtos
+Content-Type: application/json
+
+{
+    "codigo": 1,
+    "nome": "Teclado",
+    "valor": 100.00
+}
